@@ -2,7 +2,6 @@
   lib,
   buildNpmPackage,
   sources,
-  cypress,
   zip,
   gnused,
   gnugrep,
@@ -25,7 +24,6 @@ in
     npmDepsHash = import ./_deps-hash/mainsail-npm.nix;
 
     nativeBuildInputs = [
-      cypress
       zip
       gnused
       gnugrep
@@ -44,7 +42,6 @@ in
 
     prePatch = ''
       export CYPRESS_INSTALL_BINARY=0
-      export CYPRESS_RUN_BINARY=${cypress}/bin/Cypress
     '';
 
     postPatch = ''

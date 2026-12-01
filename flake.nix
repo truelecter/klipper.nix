@@ -2,7 +2,7 @@
   description = "Klipper for NixOS: Klipper and Kalico with plugins, firmware builds and flashers, Katapult, Moonraker, Mainsail, KlipperScreen, camera-streamer, Mobileraker companion, Spoolman";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
