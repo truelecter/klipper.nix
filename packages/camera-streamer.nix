@@ -29,6 +29,9 @@ stdenv.mkDerivation rec {
 
   hardeningDisable = ["all"];
 
+  # The Makefile builds with -Werror; GCC 16 flags an unused variable in util/opts/opts.c.
+  env.NIX_CFLAGS_COMPILE = "-Wno-error=unused-but-set-variable";
+
   makeFlags =
     [
       # Targets
