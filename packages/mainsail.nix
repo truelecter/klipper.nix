@@ -1,6 +1,7 @@
 {
   lib,
   buildNpmPackage,
+  dart-sass,
   sources,
   zip,
   gnused,
@@ -28,9 +29,17 @@ in
       gnused
       gnugrep
       findutils
+      dart-sass
     ];
 
     dontNpmBuild = true;
+
+    # sass-embedded's bundled Dart compiler won't run in the sandbox; use nixpkgs' dart-sass.
+    # https://github.com/sass/embedded-host-node/issues/334
+    preBuild = ''
+      substituteInPlace node_modules/sass-embedded/dist/lib/src/compiler-path.js \
+        --replace-fail 'compilerCommand = (() => {' 'compilerCommand = (() => { return ["dart-sass"];'
+    '';
 
     buildPhase = ''
       runHook preBuild
