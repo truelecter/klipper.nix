@@ -20,27 +20,27 @@
   };
   experimental-kalico = {
     pname = "experimental-kalico";
-    version = "42320b3d6ae1bf3746e9e7064bfdd10378120976";
+    version = "fb4e09bc750b5a638ea873cb5211f95bd92efdac";
     src = fetchFromGitHub {
       owner = "KalicoCrew";
       repo = "kalico";
-      rev = "42320b3d6ae1bf3746e9e7064bfdd10378120976";
+      rev = "fb4e09bc750b5a638ea873cb5211f95bd92efdac";
       fetchSubmodules = false;
-      sha256 = "sha256-wS69o+mzlBm8xya1Br3wwZL8aJ+sAa7SmUhIBKX9O/Q=";
+      sha256 = "sha256-pR6QT/Xz2DYXaj31k5OYEygn7TMbOR8nK+ee6fpdmcA=";
     };
-    date = "2026-10-21";
+    date = "2026-11-18";
   };
   kalico = {
     pname = "kalico";
-    version = "550d21fba6db352aebe6571224d646fb4d10a2b9";
+    version = "d13618c659f49b1a9235c80a5b16fc4cc6967952";
     src = fetchFromGitHub {
       owner = "KalicoCrew";
       repo = "kalico";
-      rev = "550d21fba6db352aebe6571224d646fb4d10a2b9";
+      rev = "d13618c659f49b1a9235c80a5b16fc4cc6967952";
       fetchSubmodules = false;
-      sha256 = "sha256-9NhfpmiFcMvEK1a9MYXVRYQhld9CzchHek3S8KEakMQ=";
+      sha256 = "sha256-7q671XbrXb2e/2cgH4Lsw2SSqt07W7nAvJChLB9mPOY=";
     };
-    date = "2026-10-28";
+    date = "2026-12-04";
   };
   katapult = {
     pname = "katapult";
@@ -56,15 +56,15 @@
   };
   klipper = {
     pname = "klipper";
-    version = "0cee841e31d701595b3e509a0b502f6e320f52a8";
+    version = "e6c3e65fd583f2759f60dbec20a559e45d08fbd3";
     src = fetchFromGitHub {
       owner = "Klipper3d";
       repo = "klipper";
-      rev = "0cee841e31d701595b3e509a0b502f6e320f52a8";
+      rev = "e6c3e65fd583f2759f60dbec20a559e45d08fbd3";
       fetchSubmodules = false;
-      sha256 = "sha256-JIo2iMjx/R6W1aY1cDL+HfnBK8yfbUqTiD7hmXcARsc=";
+      sha256 = "sha256-QpRGYjiaPAxldIqXZT/EemPv/G9Mw7/9fqKu9Y4V+qI=";
     };
-    date = "2026-10-28";
+    date = "2026-11-27";
   };
   klipper-cartographer = {
     pname = "klipper-cartographer";
@@ -80,13 +80,13 @@
   };
   klipper-cartographer-plugin = {
     pname = "klipper-cartographer-plugin";
-    version = "v1.10.1";
+    version = "v1.11.0";
     src = fetchFromGitHub {
       owner = "Cartographer3D";
       repo = "cartographer3d-plugin";
-      rev = "v1.10.1";
+      rev = "v1.11.0";
       fetchSubmodules = false;
-      sha256 = "sha256-eMtm4HWLNdjxU7jgIFJE9kPIXCymYVTxK1Bbr2+YRgw=";
+      sha256 = "sha256-1XZDAPLjYGAtYaLTv/JBLZJH2rcGqObOAFwRuWX28es=";
     };
   };
   klipper-chopper-resonance-tuner = {
@@ -115,27 +115,27 @@
   };
   klipper-gcode_shell_command = {
     pname = "klipper-gcode_shell_command";
-    version = "d3e538de7b3163abe27fdf8116a60716d4db31ce";
+    version = "8f5b21280c1e6be6963a7add63484a35c49d8d94";
     src = fetchFromGitHub {
       owner = "dw-0";
       repo = "kiauh";
-      rev = "d3e538de7b3163abe27fdf8116a60716d4db31ce";
+      rev = "8f5b21280c1e6be6963a7add63484a35c49d8d94";
       fetchSubmodules = false;
-      sha256 = "sha256-+5Rc1Y8zMvaE9MApDt/IqKHeGCdpN+RmYmgJMHFgYT4=";
+      sha256 = "sha256-uCQVUIDTQ7z90s7pf0nedtGF/QdUTrxij1zpASiAQhc=";
     };
-    date = "2026-08-03";
+    date = "2026-11-10";
   };
   klipper-happy-hare = {
     pname = "klipper-happy-hare";
-    version = "70aa90fb9aa18787de445235bd26a0665168c441";
+    version = "8ca59877131cca1ff9be1c3d36676241ff629784";
     src = fetchFromGitHub {
       owner = "moggieuk";
       repo = "Happy-Hare";
-      rev = "70aa90fb9aa18787de445235bd26a0665168c441";
+      rev = "8ca59877131cca1ff9be1c3d36676241ff629784";
       fetchSubmodules = false;
-      sha256 = "sha256-0SQ99KutKFluI+uno29d0qe3N0DRSO1vAVFWxPRI9UM=";
+      sha256 = "sha256-FsYbGKtFMl6ouup9cDYQ9FrSmTB0WQORuemHIrKXmok=";
     };
-    date = "2026-10-19";
+    date = "2026-12-01";
   };
   klipper-kamp = {
     pname = "klipper-kamp";
@@ -210,15 +210,15 @@
   };
   klipper-screen = {
     pname = "klipper-screen";
-    version = "34610ceae31e12a10cc980e20a1dec9976f97dd4";
+    version = "7aeb1d46554b30e2c1fbe82673de922bec627fa8";
     src = fetchFromGitHub {
       owner = "jordanruthe";
       repo = "KlipperScreen";
-      rev = "34610ceae31e12a10cc980e20a1dec9976f97dd4";
+      rev = "7aeb1d46554b30e2c1fbe82673de922bec627fa8";
       fetchSubmodules = false;
-      sha256 = "sha256-H/nXa5xGi8DChbAhk64HwXofiDTW4abep5ws8uqGpAY=";
+      sha256 = "sha256-4hflfJyl8EVsS07PCfnxL0O25eUJgyxYtqdoXI1mRBs=";
     };
-    date = "2026-10-25";
+    date = "2026-12-01";
   };
   klipper-z-calibration = {
     pname = "klipper-z-calibration";
@@ -233,27 +233,27 @@
   };
   klipper_tmc_autotune = {
     pname = "klipper_tmc_autotune";
-    version = "9f88cf7a8cabf5890d56fee2c688f2fe61087683";
+    version = "72cb8e01393c571de828aa7124d9abb881a72b35";
     src = fetchFromGitHub {
       owner = "andrewmcgr";
       repo = "klipper_tmc_autotune";
-      rev = "9f88cf7a8cabf5890d56fee2c688f2fe61087683";
+      rev = "72cb8e01393c571de828aa7124d9abb881a72b35";
       fetchSubmodules = false;
-      sha256 = "sha256-h+d1LQ1QuHVgwznW0zYylmBH9s1TiNa8fSGqRpJCf14=";
+      sha256 = "sha256-iaqehwdRX/xnYY+kGxFlqgyOnKtdPEIzASz3ni142H4=";
     };
-    date = "2026-10-25";
+    date = "2026-11-26";
   };
   libdatachannel_latest = {
     pname = "libdatachannel_latest";
-    version = "bdc5ff28e9d3b863144c94a677ecf5bf043aaf15";
+    version = "ec717c8c76bafff44af9b997ff09944e1c244716";
     src = fetchFromGitHub {
       owner = "paullouisageneau";
       repo = "libdatachannel";
-      rev = "bdc5ff28e9d3b863144c94a677ecf5bf043aaf15";
+      rev = "ec717c8c76bafff44af9b997ff09944e1c244716";
       fetchSubmodules = true;
-      sha256 = "sha256-RRcs4bMCfIfzyd1ylwq+oFWDOMF07+mfbe8ML/rKFbs=";
+      sha256 = "sha256-SAMX4wxHQyeYqPTeUZfMgzpqIxrZ88NhGf5TNP/0ETw=";
     };
-    date = "2026-10-07";
+    date = "2026-12-02";
   };
   libjuice = {
     pname = "libjuice";
@@ -276,15 +276,15 @@
   };
   mainsail = {
     pname = "mainsail";
-    version = "e8e994a6d83fd5561a1e9b78ea76ce65a615f9c4";
+    version = "a83cee8fd7f8d24dd54297c10b15fceb9e73d7ed";
     src = fetchFromGitHub {
       owner = "mainsail-crew";
       repo = "mainsail";
-      rev = "e8e994a6d83fd5561a1e9b78ea76ce65a615f9c4";
+      rev = "a83cee8fd7f8d24dd54297c10b15fceb9e73d7ed";
       fetchSubmodules = false;
-      sha256 = "sha256-QZ9fpMHxSllgqJeqygpp+a3OfyUVEGtOEeolI5HOsNw=";
+      sha256 = "sha256-fZJMwqu+DILpn3EyRtM80gvz2opyNwZbd9/M9hFXzmg=";
     };
-    date = "2026-10-30";
+    date = "2026-12-04";
   };
   mobileraker-companion = {
     pname = "mobileraker-companion";
@@ -300,15 +300,15 @@
   };
   moonraker = {
     pname = "moonraker";
-    version = "b559b9a81161f958a43c2f527b6ad96f73310d5d";
+    version = "73e8d797660c157ba5740820bef4238c5537e731";
     src = fetchFromGitHub {
       owner = "Arksine";
       repo = "moonraker";
-      rev = "b559b9a81161f958a43c2f527b6ad96f73310d5d";
+      rev = "73e8d797660c157ba5740820bef4238c5537e731";
       fetchSubmodules = false;
-      sha256 = "sha256-X+L/YVgKZVu4t3QyMwHZVLYhwxli45ZY/SRc0WKBQC0=";
+      sha256 = "sha256-5AlrmDnF3axP8Xtw+x3WUyWRfkkXXzf9/36skEwUae0=";
     };
-    date = "2026-10-21";
+    date = "2026-12-02";
   };
   python-networkmanager = {
     pname = "python-networkmanager";
@@ -336,10 +336,10 @@
   };
   spoolman = {
     pname = "spoolman";
-    version = "v0.27.0";
+    version = "v0.27.1";
     src = fetchurl {
-      url = "https://github.com/Donkie/Spoolman/releases/download/v0.27.0/spoolman.zip";
-      sha256 = "sha256-vMlhr0wg161/F0D1YJzT79lMRVa6r666UDYSLdfkZwQ=";
+      url = "https://github.com/Donkie/Spoolman/releases/download/v0.27.1/spoolman.zip";
+      sha256 = "sha256-d7oQ+lBaQs72Buq+wafJpbk8UdxABnRWopp9lIDvJ9Y=";
     };
   };
 }
