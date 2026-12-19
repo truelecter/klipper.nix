@@ -210,15 +210,15 @@
   };
   klipper-screen = {
     pname = "klipper-screen";
-    version = "402d2adbb8315cbab42f1c308be7fe762fe1934f";
+    version = "c198419fc4ee55380e9a2c1c6b5011d83feed531";
     src = fetchFromGitHub {
       owner = "jordanruthe";
       repo = "KlipperScreen";
-      rev = "402d2adbb8315cbab42f1c308be7fe762fe1934f";
+      rev = "c198419fc4ee55380e9a2c1c6b5011d83feed531";
       fetchSubmodules = false;
-      sha256 = "sha256-i6ZNovDTP1ei8mtxitiDnBjNu4nyP/76AxEoy4xg3Zg=";
+      sha256 = "sha256-TTTPZ54cbM9xy1RO6On+VgiD8CGHvz1yuipKvdaJt3g=";
     };
-    date = "2026-12-11";
+    date = "2026-12-17";
   };
   klipper-z-calibration = {
     pname = "klipper-z-calibration";
@@ -245,15 +245,15 @@
   };
   libdatachannel_latest = {
     pname = "libdatachannel_latest";
-    version = "976f57579eb3129953d54fd633aee42d4b90f78a";
+    version = "d4c176b25052284f119263f095492410ed29d3d9";
     src = fetchFromGitHub {
       owner = "paullouisageneau";
       repo = "libdatachannel";
-      rev = "976f57579eb3129953d54fd633aee42d4b90f78a";
+      rev = "d4c176b25052284f119263f095492410ed29d3d9";
       fetchSubmodules = true;
-      sha256 = "sha256-7baYJObz5DXaHZEpVedc63etFM+g0EgYf752gJ3hD1A=";
+      sha256 = "sha256-MYEfXnBbQ6CR8mI3eRhL+wOL6G9CyolabZVHfrsQ8co=";
     };
-    date = "2026-12-10";
+    date = "2026-12-13";
   };
   libjuice = {
     pname = "libjuice";
@@ -276,27 +276,27 @@
   };
   mainsail = {
     pname = "mainsail";
-    version = "2040cb3791cb84c3a011b41d018b0fcf2f40d147";
+    version = "d5fc19d066ea117bd65ce0c842e23d23673502d6";
     src = fetchFromGitHub {
       owner = "mainsail-crew";
       repo = "mainsail";
-      rev = "2040cb3791cb84c3a011b41d018b0fcf2f40d147";
+      rev = "d5fc19d066ea117bd65ce0c842e23d23673502d6";
       fetchSubmodules = false;
-      sha256 = "sha256-/sfqPchJONBALneTFP7O1q+uo99kvhQyY+6HUih2iio=";
+      sha256 = "sha256-ILfhUdv78d4FM4MP8gHfXmjWERDEVyEabVXV6I3EOXQ=";
     };
-    date = "2026-12-10";
+    date = "2026-12-15";
   };
   mobileraker-companion = {
     pname = "mobileraker-companion";
-    version = "a75041ba98a13ad5ada6ba0947c43d3910102e37";
+    version = "ae69389c602101c58421f4ab1c96a6e5b867a047";
     src = fetchFromGitHub {
       owner = "Clon1998";
       repo = "mobileraker_companion";
-      rev = "a75041ba98a13ad5ada6ba0947c43d3910102e37";
+      rev = "ae69389c602101c58421f4ab1c96a6e5b867a047";
       fetchSubmodules = false;
-      sha256 = "sha256-KuqveerQCHAGg4PE7RKqTdQUEJTbyTli5xv6Zl4GZvE=";
+      sha256 = "sha256-bfz8rfeY6m7APqbtW79U1AluEehksWVnJ4eGMSq/ybs=";
     };
-    date = "2026-12-11";
+    date = "2026-12-15";
   };
   moonraker = {
     pname = "moonraker";
