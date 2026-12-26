@@ -15,9 +15,17 @@
   # Moonraker takes its version from git tags, which the source tree lacks.
   version = "0.0.0+g${lib.substring 0 7 sources.moonraker.version}";
 
+  uvLock = lib.importTOML "${src}/uv.lock";
+
   # Versions come from upstream's uv.lock.
   workspace = uv2nix.lib.workspace.loadWorkspace {
     workspaceRoot = src;
+    # uv2nix rejects `group-requires-python`; it only covers the docs group.
+    uvLock =
+      uvLock
+      // {
+        package = map (package: removeAttrs package ["group-requires-python"]) uvLock.package;
+      };
   };
 
   soext = stdenv.hostPlatform.extensions.sharedLibrary;
