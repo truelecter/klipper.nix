@@ -19,10 +19,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
 
+      # Without a token, nvchecker shares the runner IP's GitHub API rate limit and fails with 403.
       - name: Update nvfetcher sources
         run: |
-          nix develop --command nvfetcher --keep-old -c sources/nvfetcher.toml -o sources
+          keyfile="$RUNNER_TEMP/nvchecker-keys.toml"
+          printf '[keys]\ngithub = "%s"\n' "$GH_TOKEN" > "$keyfile"
+          nix develop --command nvfetcher --keep-old -k "$keyfile" -c sources/nvfetcher.toml -o sources
           git commit -am "deps(sources): update sources" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Update the Mainsail npm dependency hash
         run: |
