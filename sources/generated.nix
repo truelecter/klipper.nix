@@ -56,15 +56,15 @@
   };
   klipper = {
     pname = "klipper";
-    version = "9ef7a5b018ce7e5c35ea1a5f25ffe332d9bf9247";
+    version = "f80637c298f8cfe7bf4c3fe57b5dbf7d40266e19";
     src = fetchFromGitHub {
       owner = "Klipper3d";
       repo = "klipper";
-      rev = "9ef7a5b018ce7e5c35ea1a5f25ffe332d9bf9247";
+      rev = "f80637c298f8cfe7bf4c3fe57b5dbf7d40266e19";
       fetchSubmodules = false;
-      sha256 = "sha256-SoGRZ5UsZowoc8tLp6zD2i61LQ3J2+FLxUj96Zir14Y=";
+      sha256 = "sha256-N3VjhkLhbIMC95NFkQ9rxcQpqNbCBhDx0h9h95J5Hkg=";
     };
-    date = "2026-12-11";
+    date = "2026-12-22";
   };
   klipper-cartographer = {
     pname = "klipper-cartographer";
@@ -127,15 +127,15 @@
   };
   klipper-happy-hare = {
     pname = "klipper-happy-hare";
-    version = "c096ee2159b87896bc3c072efdc40ca90774e300";
+    version = "b7c0a351c8dec7ff7f0c3a1dfb3b0ca94112703a";
     src = fetchFromGitHub {
       owner = "moggieuk";
       repo = "Happy-Hare";
-      rev = "c096ee2159b87896bc3c072efdc40ca90774e300";
+      rev = "b7c0a351c8dec7ff7f0c3a1dfb3b0ca94112703a";
       fetchSubmodules = false;
-      sha256 = "sha256-3y3rnOgsMe/OqoUe6pG7WVaowK/DJU9T9Ql6R5GVR+A=";
+      sha256 = "sha256-wU0+cHUsg05T/2gHuWvDxYcUYvsaP/B1RC6hYnP0IWg=";
     };
-    date = "2026-12-05";
+    date = "2026-12-22";
   };
   klipper-kamp = {
     pname = "klipper-kamp";
@@ -210,15 +210,15 @@
   };
   klipper-screen = {
     pname = "klipper-screen";
-    version = "c198419fc4ee55380e9a2c1c6b5011d83feed531";
+    version = "762eadb58ccbc84330b53e70b1a5e8b7b2cc4d9a";
     src = fetchFromGitHub {
       owner = "jordanruthe";
       repo = "KlipperScreen";
-      rev = "c198419fc4ee55380e9a2c1c6b5011d83feed531";
+      rev = "762eadb58ccbc84330b53e70b1a5e8b7b2cc4d9a";
       fetchSubmodules = false;
-      sha256 = "sha256-TTTPZ54cbM9xy1RO6On+VgiD8CGHvz1yuipKvdaJt3g=";
+      sha256 = "sha256-FIYDtfs3r3ql6U1R27Mkh7ShkgL6LgD1S4JEDKTCRRI=";
     };
-    date = "2026-12-17";
+    date = "2026-12-24";
   };
   klipper-z-calibration = {
     pname = "klipper-z-calibration";
@@ -245,15 +245,15 @@
   };
   libdatachannel_latest = {
     pname = "libdatachannel_latest";
-    version = "d4c176b25052284f119263f095492410ed29d3d9";
+    version = "9e341a5ccc26b1aafd405f62b775939a9741bfce";
     src = fetchFromGitHub {
       owner = "paullouisageneau";
       repo = "libdatachannel";
-      rev = "d4c176b25052284f119263f095492410ed29d3d9";
+      rev = "9e341a5ccc26b1aafd405f62b775939a9741bfce";
       fetchSubmodules = true;
-      sha256 = "sha256-MYEfXnBbQ6CR8mI3eRhL+wOL6G9CyolabZVHfrsQ8co=";
+      sha256 = "sha256-Xh09eNtVhwkCPeUVw+WZBPV5a9Y9GDRCr81VxYYAHUQ=";
     };
-    date = "2026-12-13";
+    date = "2026-12-26";
   };
   libjuice = {
     pname = "libjuice";
@@ -276,15 +276,15 @@
   };
   mainsail = {
     pname = "mainsail";
-    version = "d5fc19d066ea117bd65ce0c842e23d23673502d6";
+    version = "c21ea1e11b171d90437858b119d5fdc846b7ae05";
     src = fetchFromGitHub {
       owner = "mainsail-crew";
       repo = "mainsail";
-      rev = "d5fc19d066ea117bd65ce0c842e23d23673502d6";
+      rev = "c21ea1e11b171d90437858b119d5fdc846b7ae05";
       fetchSubmodules = false;
-      sha256 = "sha256-ILfhUdv78d4FM4MP8gHfXmjWERDEVyEabVXV6I3EOXQ=";
+      sha256 = "sha256-4WAvKpyJwt8RWqbjwb/4ihHcSzi1+IHK6ja3s8SqSfk=";
     };
-    date = "2026-12-15";
+    date = "2026-12-26";
   };
   mobileraker-companion = {
     pname = "mobileraker-companion";
@@ -300,15 +300,15 @@
   };
   moonraker = {
     pname = "moonraker";
-    version = "73e8d797660c157ba5740820bef4238c5537e731";
+    version = "e0942594efb1c141ba2ff004257f5833aae21e28";
     src = fetchFromGitHub {
       owner = "Arksine";
       repo = "moonraker";
-      rev = "73e8d797660c157ba5740820bef4238c5537e731";
+      rev = "e0942594efb1c141ba2ff004257f5833aae21e28";
       fetchSubmodules = false;
-      sha256 = "sha256-5AlrmDnF3axP8Xtw+x3WUyWRfkkXXzf9/36skEwUae0=";
+      sha256 = "sha256-r08GdRe6Mmsx+jV2VJPJgXY+HKposHADDSI/QvLkAmc=";
     };
-    date = "2026-12-02";
+    date = "2026-12-25";
   };
   python-networkmanager = {
     pname = "python-networkmanager";
